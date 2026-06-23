@@ -1,0 +1,19 @@
+# 输出与临时文件
+output/
+*.tmp
+/tmp/
+
+# 环境与密钥
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db
